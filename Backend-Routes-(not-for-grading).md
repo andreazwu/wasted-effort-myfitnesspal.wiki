@@ -221,16 +221,16 @@ user's information.
     }
     ```
 
-## LOG FOOD TO DIARY
+## FOOD LOGS
 
-### Get all Food Logs in Food Diary
+### Get all Food Logs in a Food Diary
 
-Returns all the Food Logs in Food Diary.
+Returns all the Food Logs in the current user's selected Food Diary.
 
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/foodlogs
+  * URL: /api/food/diary/:diaryid
   * Body: none
 
 * Successful Response
@@ -248,6 +248,7 @@ Returns all the Food Logs in Food Diary.
           "diary_id": 3,
           "food_name": "chicken noodle soup",
           "nutritional_data": { 
+              "food_image": "https://d2xdmhkmkbyw75.cloudfront.net/256_highres.jpg",
               "food_tag_id": 256,
               "food_name" : "chicken noodle soup",
               "serving_qty": 1,
@@ -261,23 +262,25 @@ Returns all the Food Logs in Food Diary.
               "cholesterol": 12.4,
               "sugars": 0.67,
               "sodium": 830.8,
-              "potassium": 59.52 }
+              "potassium": 59.52,
+              "full_nutrients": [ { "attr_id": 203, "value": 3.1496 }, { }, { } ] 
+              },
           "quantity": 2.0,
-          "unit": cup,
+          "unit": "cup",
           "meal": "lunch"
-        } 
+        }, { }, { }
       ]
     }
     ```
 
-### Get all Products listed by the Current User
+### (Low Priority, frontend modal) Get details of a Food Log from its id
 
-Returns all the products listed (created) by the current user.
+Returns the details of a food log specified by its id.
 
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/products/current
+  * URL: /api/food/:foodlogid
   * Body: none
 
 * Successful Response
@@ -287,61 +290,38 @@ Returns all the products listed (created) by the current user.
   * Body:
 
     ```json
-    {
-      "Products": [
+
         {
           "id": 1,
-          "sellerId": 1,
-          "category": "Christmas",
-          "name": "Christmas Tree",
-          "description": "This is a very pretty Christmas Tree",
-          "price": 123.0,
-          "stock": 50,
-          "avgRating": 4.5,
-          "previewImage": "image url"
+          "user_id": 1,
+          "diary_id": 3,
+          "food_name": "chicken noodle soup",
+          "nutritional_data": { 
+              "food_image": "https://d2xdmhkmkbyw75.cloudfront.net/256_highres.jpg",
+              "food_tag_id": 256,
+              "food_name" : "chicken noodle soup",
+              "serving_qty": 1,
+              "serving_unit": "cup",
+              "calories": 59.52,
+              "carbs": 7.37,
+              "protein": 2.88,
+              "fat": 1.88,
+              "saturated_fat": 0.47,
+              "fiber": 1.24,
+              "cholesterol": 12.4,
+              "sugars": 0.67,
+              "sodium": 830.8,
+              "potassium": 59.52,
+              "full_nutrients": [ { "attr_id": 203, "value": 3.1496 }, { }, { } ] 
+              },
+          "quantity": 2.0,
+          "unit": "cup",
+          "meal": "lunch"
         }
-      ]
-    }
-    ```
-
-### Get details of a Product from an id
-
-Returns the details of a product specified by its id.
-
-* Require Authentication: false
-* Request
-  * Method: GET
-  * URL: /api/products/:product_id
-  * Body: none
-
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-
-    {
-        "avgRating": 5.0,
-        "category": "Halloween",
-        "description": "A scary and fun sign for your coffee bar for Halloween!! It's about 12x23 inches in size. No other accessories included",
-        "id": 1,
-        "name": "Witches brew coffee house sign, coffee bar sign, Halloween sign, fall sign, coffee sign, witch sign, gift, PREORDER",
-        "numReviews": 1,
-        "price": "75.10",
-        "productImages": [
-            "https://i.etsystatic.com/16985177/r/il/6ca93a/3417627453/il_794xN.3417627453_omqu.jpg"
-        ],
-        "salesNumber": 639,
-        "seller": "AnyaHoliday",
-        "sellerId": 1,
-        "stock": 5
-    }
 
     ```
 
-* Error response: Couldn't find a Product with the specified id
+* Error response: Couldn't find a Food Log with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -349,31 +329,30 @@ Returns the details of a product specified by its id.
 
     ```json
     {
-      "message": "Product couldn't be found",
+      "message": "Food Log couldn't be found",
       "statusCode": 404
     }
     ```
 
-### Create a Product Listing
+### Create a Food Log
 
-Creates and returns a new product.
+Creates and returns a new food log.
 
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/products
+  * URL: /api/food/
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
-    {
-      "category": "Christmas",
-      "name": "Christmas Tree",
-      "description": "This is a very pretty Christmas Tree",
-      "price": 123.0,
-      "stock": 50
-    }
+        {
+          "food_name": "chicken noodle soup",
+          "quantity": 2.0,
+          "unit": "cup",
+          "meal": "lunch"
+        }
     ```
 
 * Successful Response
@@ -383,15 +362,33 @@ Creates and returns a new product.
   * Body:
 
     ```json
-    {
-      "id": 1,
-      "sellerId": 1,
-      "category": "Christmas",
-      "name": "Christmas Tree",
-      "description": "This is a very pretty Christmas Tree",
-      "price": 123.0,
-      "stock": 50
-    }
+        {
+          "id": 1,
+          "user_id": 1,
+          "diary_id": 3,
+          "food_name": "chicken noodle soup",
+          "nutritional_data": { 
+              "food_image": "https://d2xdmhkmkbyw75.cloudfront.net/256_highres.jpg",
+              "food_tag_id": 256,
+              "food_name" : "chicken noodle soup",
+              "serving_qty": 1,
+              "serving_unit": "cup",
+              "calories": 59.52,
+              "carbs": 7.37,
+              "protein": 2.88,
+              "fat": 1.88,
+              "saturated_fat": 0.47,
+              "fiber": 1.24,
+              "cholesterol": 12.4,
+              "sugars": 0.67,
+              "sodium": 830.8,
+              "potassium": 59.52,
+              "full_nutrients": [ { "attr_id": 203, "value": 3.1496 }, { }, { } ] 
+              },
+          "quantity": 2.0,
+          "unit": "cup",
+          "meal": "lunch"
+        }
     ```
 
 * Error Response: Body validation error
