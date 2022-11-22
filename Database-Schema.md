@@ -26,9 +26,6 @@
 `POST /api/food/`
 * Create a new food log 
 
-`GET /api/food/:foodlogid`
-* View details of an existing food log
-
 `PUT /api/food/:foodlogid`
 * Edit an existing food log
 
@@ -39,9 +36,6 @@
 
 `GET /api/exercise/diary/:diaryid`
 * Returns all the exercise logs in a diary
-
-`GET /api/exercise/:exerciselogid`
-* View details of an existing exercise log
 
 `POST /api/exercise/`
 * Create a new exercise log 
