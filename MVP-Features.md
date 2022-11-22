@@ -62,5 +62,5 @@
 * private message other members
 ## 16. (Bonus) AI Bot
 * evil cheese-pirate suggesting things to do (aka things to avoid) as he'll try to sabotage
-<img src="https://pbs.twimg.com/media/FiCMgWqXkAQcISZ?format=jpg&name=large" width=180px height=180px></img>
+* <img src="https://pbs.twimg.com/media/FiCMgWqXkAQcISZ?format=jpg&name=large" width=180px height=180px></img>
 
