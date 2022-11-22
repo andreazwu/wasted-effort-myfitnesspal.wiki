@@ -12,6 +12,8 @@
 
 ## Log Food
 ![image](https://user-images.githubusercontent.com/17817050/203380408-0d7e2a7f-1fd0-4b29-8a3d-bda864ceebf7.png)
+![image](https://user-images.githubusercontent.com/17817050/203403839-c3cd7e4e-5eb2-4abc-814e-48c399e5f0c8.png)
+
 (after clicking on "add food":)
 ![image](https://user-images.githubusercontent.com/17817050/203379372-8390e2ec-ee72-4502-a59d-77f55c090d36.png)
 
