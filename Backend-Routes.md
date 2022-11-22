@@ -221,16 +221,16 @@ user's information.
     }
     ```
 
-## PRODUCT LISTINGS
+## LOG FOOD TO DIARY
 
-### Get all Products
+### Get all Food Logs in Food Diary
 
-Returns all the Products.
+Returns all the Food Logs in Food Diary.
 
-* Require Authentication: false
+* Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/products
+  * URL: /api/foodlogs
   * Body: none
 
 * Successful Response
@@ -241,17 +241,31 @@ Returns all the Products.
 
     ```json
     {
-      "Products": [
+      "FoodLogs": [
         {
           "id": 1,
-          "sellerId": 1,
-          "category": "Christmas",
-          "name": "Christmas Tree",
-          "description": "This is a very pretty Christmas Tree",
-          "price": 123.0,
-          "stock": 50,
-          "previewImage": "image url"
-        }
+          "user_id": 1,
+          "diary_id": 3,
+          "food_name": "chicken noodle soup",
+          "nutritional_data": { 
+              "food_tag_id": 256,
+              "food_name" : "chicken noodle soup",
+              "serving_qty": 1,
+              "serving_unit": "cup",
+              "calories": 59.52,
+              "carbs": 7.37,
+              "protein": 2.88,
+              "fat": 1.88,
+              "saturated_fat": 0.47,
+              "fiber": 1.24,
+              "cholesterol": 12.4,
+              "sugars": 0.67,
+              "sodium": 830.8,
+              "potassium": 59.52 }
+          "quantity": 2.0,
+          "unit": cup,
+          "meal": "lunch"
+        } 
       ]
     }
     ```
