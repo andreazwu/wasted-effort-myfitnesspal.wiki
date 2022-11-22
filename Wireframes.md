@@ -10,9 +10,6 @@
 ## Login Page
 ![image](https://user-images.githubusercontent.com/17817050/203378130-be788905-988a-43c9-bc4e-2b9455f4958e.png)
 
-## Home Feed 
-![image](https://user-images.githubusercontent.com/17817050/203378657-767d7622-dfd0-4782-9cb7-98cff0226de7.png)
-
 ## Log Food
 ![image](https://user-images.githubusercontent.com/17817050/203380408-0d7e2a7f-1fd0-4b29-8a3d-bda864ceebf7.png)
 (after clicking on "add food":)
@@ -22,6 +19,5 @@
 ![image](https://user-images.githubusercontent.com/17817050/203380612-8890f9d6-e973-498f-bf31-c3ad0edf2816.png)
 (after clicking on "add exercise":)
 ![image](https://user-images.githubusercontent.com/17817050/203379652-43af6d55-57c3-4244-b523-dfe15cc8bbd6.png)
-
 
 
