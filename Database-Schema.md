@@ -45,3 +45,15 @@
 
 `DELETE /api/food/:exerciselogid`
 * Delete an existing exercise log
+
+## EXTERNAL API:
+`GET https://trackapi.nutritionix.com/v2/search/instant?query=${item}`
+* Fetch a list of foods based on the searched keyword
+
+`POST https://trackapi.nutritionix.com/v2/natural/nutrients`
+* Fetch nutritional values of the queried food item
+
+`POST https://trackapi.nutritionix.com/v2/natural/exercise`
+* Fetch exercise details (calories burned) of the queried exercise
+
+
