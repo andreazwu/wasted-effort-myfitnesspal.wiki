@@ -23,13 +23,14 @@
 
 ## 4. Log Health Data to Diary
 
-* Daily log of weight (optional progress photo)
-* For users with existing medical conditions can log their relevant health data - (HTN - blood pressure; Diabetes - blood sugar)
-* 
+* CRUD like the other diaries
+* Daily log of weight (optional progress photo) - will calculate BMI
+* For users with existing medical conditions, option to log their relevant health data - (HTN - blood pressure; Diabetes - blood sugar)
 
 ## 5. List of My Diaries
 
-* All users can search for products via keyword (case insensitive).
+* CRUD
+* List of the diaries by date - with summary of food/ exercise/ health data logs
 
 ## 6. (Bonus) User Profile
 * Users will be prompted to enter more information under their profile page - medical conditions, dietary restrictions/ preferences, height, weight, (body measurement)
