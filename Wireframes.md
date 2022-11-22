@@ -19,6 +19,8 @@
 
 ## Log Exercise
 ![image](https://user-images.githubusercontent.com/17817050/203380612-8890f9d6-e973-498f-bf31-c3ad0edf2816.png)
+![image](https://user-images.githubusercontent.com/17817050/203404290-cea7d8d3-f111-474d-812a-cb749a95c7d3.png)
+
 (after clicking on "add exercise":)
 ![image](https://user-images.githubusercontent.com/17817050/203379652-43af6d55-57c3-4244-b523-dfe15cc8bbd6.png)
 
