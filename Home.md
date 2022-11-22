@@ -17,7 +17,7 @@
 * Status - users can post status that shows up on other members' feed
 * Like/Comment - users can interact with others' posted statuses
 * Message other members
-* AI bot - evil cheese-pirate suggesting things to do (aka things you should avoid) as he's trying to sabotage your progress
+* AI bot - evil cheese-pirate suggesting things to do (aka things to avoid) as he'll try to sabotage your progress
 <img src="https://pbs.twimg.com/media/FiCMgWqXkAQcISZ?format=jpg&name=large" width=180px height=180px></img>
 
 ### **Scorecard**: 
