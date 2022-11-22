@@ -354,7 +354,7 @@ Creates and returns a new food log.
           "meal": "lunch"
         }
     ```
->>>>>>>>>>>>>>>>>>>>>>>>>>>>> make external API fetch <<<<<<<<<<<<<<<<<<<<<<<<
+-------------- make external API fetch <<<<<<<<<<<<<<<<<<<<<<<<
 * Successful Response
   * Status Code: 201
   * Headers:
