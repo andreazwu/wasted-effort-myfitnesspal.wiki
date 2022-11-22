@@ -354,7 +354,7 @@ Creates and returns a new food log.
           "meal": "lunch"
         }
     ```
-
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>> make external API fetch <<<<<<<<<<<<<<<<<<<<<<<<
 * Successful Response
   * Status Code: 201
   * Headers:
@@ -402,14 +402,17 @@ Creates and returns a new food log.
       "message": "Validation Error",
       "statusCode": 400,
       "errors": {
-          "category": "Category is required",
-          "name": "Name is required",
-          "description": "Description is required",
-          "price": "Price is required (number more than 0)",
-          "stock": "Stock is required (number more than 0)"
+          "food_name": "food name is required",
+          "quantity": "quantity is required",
+          "unit": "unit is required",
+          "meal": "meal selection is required"
       }
     }
     ```
+---------- unedited from this point on ------------
+---------- unedited from this point on ------------
+---------- unedited from this point on ------------
+---------- unedited from this point on ------------
 
 ### Add an Image to a Product based on the Product's id
 
