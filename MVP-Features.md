@@ -13,7 +13,7 @@
 * Logged in users can edit and delete the food logged in their food diary.
 * Nutritional values will be calculated at the bottom of their food diary.
 * (bonus) Warning for foods containing high saturated fat/ added sugar/ sodium content -- possible tailored messages to user's medical condition/ goals (eg: "food contains gluten" for users with celiac disease)
-* (bonus) Clicking on the food will show modal of its nutritional values
+* (bonus) Clicking on the logged food will show a modal containing its nutritional values
 
 ## 3. Log Exercise to Diary
 
