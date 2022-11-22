@@ -24,7 +24,7 @@
 https://docs.google.com/spreadsheets/d/1UiwUY9CAe9QmIGYAm9oHOVa4_oYIeE9dcMAIhYXZ9BI/edit?usp=sharing
 
 ### **Github**: 
-https://github.com/andreazwu/capstone
+https://github.com/andreazwu/wasted-effort-myfitnesspal
 
 ### **Live Site**: 
 
