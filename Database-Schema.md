@@ -21,27 +21,27 @@
 ## FOOD LOGS
 
 `GET /api/food/diary/:diaryid`
-*Returns all the food logs in a diary
+* Returns all the food logs in a diary
 
 `POST /api/food/`
-*Create a new food log 
+* Create a new food log 
 
 `PUT /api/food/:foodlogid`
-*Edit an existing food log
+* Edit an existing food log
 
 `DELETE /api/food/:foodlogid`
-*Delete an existing food log
+* Delete an existing food log
 
 ## EXERCISE LOGS
 
 `GET /api/exercise/diary/:diaryid`
-*Returns all the exercise logs in a diary
+* Returns all the exercise logs in a diary
 
 `POST /api/exercise/`
-*Create a new exercise log 
+* Create a new exercise log 
 
 `PUT /api/exercise/:exerciselogid`
-*Edit an existing exercise log
+* Edit an existing exercise log
 
 `DELETE /api/food/:exerciselogid`
-*Delete an existing exercise log
+* Delete an existing exercise log
